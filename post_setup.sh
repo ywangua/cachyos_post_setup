@@ -8,7 +8,7 @@ paru -Syu
 # install google chrome
 paru -Sy --noconfirm google-chrome
 # install apps for writing
-paru -Sy --noconfirm libreoffice-fresh jdk-openjdk visual-studio-code-bin zotero quarto-cli typst texlive-basic texlive-latex texlive-latexrecommended texlive-latexextra texlive-fontsrecommended texlive-binextra wps-office-cn ttf-fangzheng ttf-ms-fonts hunspell hunspell-en_us espanso-wayland
+paru -Sy --noconfirm libreoffice-fresh jdk-openjdk visual-studio-code-bin zotero quarto-cli typst texlive-basic texlive-latex texlive-latexrecommended texlive-latexextra texlive-fontsrecommended texlive-binextra texlive-plaingeneric texlive-fontsextra wps-office-cn ttf-fangzheng ttf-ms-fonts hunspell hunspell-en_us espanso-wayland
 # install apps for figure/image processing/preparing
 paru -Sy --noconfirm gimp inkscape fiji-bin
 # install apps for coding/data analysis
