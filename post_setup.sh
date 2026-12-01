@@ -34,6 +34,10 @@ python3 install.py
 python3 proxy.py
 cd ..
 
+# set up clipboard for zathura
+mkdir -p ~/.config/zathura
+echo "set selection-clipboard clipboard" >> ~/.config/zathura/zathurarc
+
 # config firewall for localsend
 sudo ufw allow 53317/tcp
 sudo ufw allow 53317/udp
