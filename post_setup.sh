@@ -53,7 +53,7 @@ cp ./boxmount ~/bin
 cp ./boxunmount ~/bin
 chmod +x ~/bin/boxmount
 chmod +x ~/bin/boxunmount
-read -r -s -n 1 -P "Press any key to continue..."
+read -r -s -n 1 -p "Press any key to continue..."
 # set up Box via rclone
 rclone config
 
@@ -64,7 +64,7 @@ echo "==    1) Virtual Keyboard => Wayland Launcher"
 echo "==    2) Input Method => Add Input Method (Rime) => Configure global options"
 echo "==    3) Set to Simplified Chinese (add 'reset: 1' to 'name: simplifcation' in the switches section)"
 echo "=========================================="
-read -r -s -n 1 -P "When 2) is completed, press any key to continue..."
+read -r -s -n 1 -p "When 2) is completed, press any key to continue..."
 # set up Chinese Input Method
 vim ~/.local/share/fcitx5/rime/build/luna_pinyin.schema.yaml
 
@@ -74,9 +74,9 @@ echo "==    1) open Zotero and quit"
 echo "==    2) copy and paste profile file and folder into ~/.zotero/zotero/"
 echo "==    1) open Zotero again and sync"
 echo "=========================================="
-read -r -s -n 1 -P "Press any key to continue..."
+read -r -s -n 1 -p "Press any key to continue..."
 
 echo "=========================================="
 echo "=============    DONE   =================="
 echo "=========================================="
-read -r -s -n 1 -P "Press any key to continue..."
+read -r -s -n 1 -p "Press any key to continue..."
